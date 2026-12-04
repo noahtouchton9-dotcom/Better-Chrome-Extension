@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Custom New Tab",
+  "version": "1.0",
+  "host_permissions": [
+    "https://allorigins.win*",
+    "https://corsproxy.io*"
+  ],
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "favicon.ico"
+  }
+}
