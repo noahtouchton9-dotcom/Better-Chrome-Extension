@@ -2,25 +2,30 @@ body {
     font-family: Arial, sans-serif;
     text-align: center;
     padding: 10px;
-    background-color: #f0f0f0;
+    background-color: #13151f;
+    color: whitesmoke;
 }
 
 html {
-    width: 250px;
+    width: 350px;
     height: 500px;
+    border-radius: 15px;
 }
 
 h1 {
-    color: #333;
+    color: #f5f5f5;
 }
 
 p {
-    color: #666;
+    color: #c1c1c1;
+}
+
+a {
+    color: #e01be0;
+    text-decoration: none;
 }
 
 .footer {
-    position: absolute;
-    bottom: 10px;
-    width: 100%;
+    transform: translateY(320px);
     text-align: center;
 }
