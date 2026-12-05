@@ -50,3 +50,88 @@ fetchNews();
             </div>
             <div id="news-container"></div>
         </div>
+
+
+//css
+
+
+#news-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  width: 70vw;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.news-card {
+  background: #20173a;
+  border: 1px solid #e1e4e8;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.news-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.news-card h3 {
+  font-size: 1.1rem;
+  margin: 0 0 8px 0;
+  color: #dcdcdc;
+}
+
+.news-card p {
+  font-size: 0.95rem;
+  color: #dcdcdc;
+  margin: 0 0 12px 0;
+  flex-grow: 1;
+}
+
+.news-card a {
+    color: rgb(242, 94, 255);
+    text-decoration: none;
+}
+
+.news-card a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  #news-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+#news {
+    margin-top: 30vh;
+    transform: translateY(-5vh);
+
+}
+
+#news-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+#news-header h2 {
+    margin: 0;
+    color: #dcdcdc;
+    font-size: 1.8rem;
+}
+
+#news-icon {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
