@@ -65,7 +65,7 @@ main {
     width: 40px;
     height: 40px;
     border: none;
-    background-image: url("img/svg/search.svg");
+    background-image: url("../../img/svg/search.svg");
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
