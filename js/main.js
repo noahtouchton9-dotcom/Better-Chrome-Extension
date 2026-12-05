@@ -45,7 +45,19 @@ function performSearch(event) {
     const searchValue = searchInput.value.trim();
     
     if (searchValue) {
-        const googleSearchUrl = `https://google.com{encodeURIComponent(searchValue)}`;
-        window.location.href = googleSearchUrl;
+      const googleSearchUrl = "https://google.com/search?q=" + encodeURIComponent(searchValue);
+      window.location.href = googleSearchUrl;
     }
 }
+
+//quotes
+
+const quotes = [
+  "Nobody can use you if you are useless",
+  "It is better to shit in the sink then to sink in the shit",
+  "Na, thats la peace",
+  "If you are losing,  go to the winning side",
+  "If you learn from failing then be a failure",
+  "If she leaves you for another, there's always her mother.",
+  "If she's blind she wont expect it from behind",
+]
