@@ -10,7 +10,7 @@
     "newtab": "index.html"
   },
   "action": {
-    "default_popup": "popup.html",
+    "default_popup": "popup/index.html",
     "default_icon": "favicon.ico"
   }
 }
